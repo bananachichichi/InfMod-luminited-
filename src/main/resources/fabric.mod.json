@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "luminited",
+	"version": "${version}",
+	"name": "Luminited",
+	"description": "Adds super meta ultra mega phoenix prefix disco fumgo dingo kicko powerful item to the game!",
+	"authors": [
+		"theGreatSenior"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/luminited/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "com.example.luminited.Luminited",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"luminited.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
