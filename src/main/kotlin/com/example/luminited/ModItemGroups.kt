@@ -14,8 +14,9 @@ object ModItemGroups // создание объекта, тоесть класс
         entries.add(ModItems.GEONIT)}.build())//указание геонита во вкладку и непосредственный билд для окончания билдера
 
     val ITEMGROUP2: ItemGroup = Registry.register(Registries.ITEM_GROUP, Luminited.id("luminited_tab2"), FabricItemGroup.builder().displayName(Text.translatable("itemGroup2.luminited")).icon{ ItemStack(ModItems.FEONIT)}.entries {_, entries ->//создание переменной типа ItemGroup которая сразу регается в реестр, в тип ITEM_GROUP, дальше через метод айди указывается ее "адрес" в реестре luminited:luminited_tab2, потом указывается имя с помощью ключа в ланг, ее иконка через итемстак, и предметы которые в ней будут присутствовать(во вкладке). не понял зачем в ентриес вот эта фигня displayContext, entries ->
-        entries.add(ModItems.GEONIT)//указание что геонит будет во вкладке
-        entries.add(ModItems.FEONIT)}.build())//укзаание что феонит будет во вкладке
+        entries.add(ModItems.GEONIT)
+        entries.add(ModItems.FEONIT)
+        entries.add(ModTools.LUMINIT_SWORD)}.build())
 
     fun init() //инит, чтобы объект проснулся
     {

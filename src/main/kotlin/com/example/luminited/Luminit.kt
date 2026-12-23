@@ -8,8 +8,9 @@ object Luminited : ModInitializer {
 
 	override fun onInitialize()
 	{
-		ModItemGroups.init()//вызов инита айтем групов
-		ModItems.init()//вызов инита айтемов
+		ModItemGroups.init()
+		ModItems.init()
+		ModTools.init()
 	}
 
 	fun id(path: String): Identifier
