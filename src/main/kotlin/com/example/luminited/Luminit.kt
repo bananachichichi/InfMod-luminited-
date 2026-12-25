@@ -11,6 +11,7 @@ object Luminited : ModInitializer {
 		ModItemGroups.init()
 		ModItems.init()
 		ModTools.init()
+		ModTools.init()
 	}
 
 	fun id(path: String): Identifier
